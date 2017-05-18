@@ -4,6 +4,7 @@ Welcome to the cubius wiki!
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
 
 An experiment has the following keys: [structure](#structure), [entity](#entity), and [fixationDuration](#fixationduration).
+You can go to example.json in the repository for examples.
 
 ## structure
 Structure is an array of JSON objects that contains experiment elements. The index of the element in the array is its default order in the experiment. The element can be [trial](#trial), [block](#block), or [run](#run). An element has to have the following keys: `id` `level`. Blocks and Runs can also have `children`.
