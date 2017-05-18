@@ -9,7 +9,6 @@ An experiment has the following keys: [structure](#structure), [entity](#entity)
 Structure is an array of JSON objects that contains experiment elements. The index of the element in the array is its default order in the experiment. The element can be [trial](#trial), [block](#block), or [run](#run). An element has to have the following keys: `id` `level`. Blocks and Runs can also have `children`.
 
 **id**
-
 Number. The unique id of an experiment element.
 
 **level**
