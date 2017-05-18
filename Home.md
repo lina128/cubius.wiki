@@ -2,10 +2,10 @@ Welcome to the cubius wiki!
 
 # Experiment Script
 
-#API
-##Experiment
+# API
+## Experiment
 
-##Modules
+## Modules
 
-##Effects
+## Effects
 
