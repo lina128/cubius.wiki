@@ -1,6 +1,6 @@
 Welcome to the cubius wiki!
 
-#Experiment Script
+# Experiment Script
 
 #API
 ##Experiment
