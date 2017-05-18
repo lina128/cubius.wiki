@@ -2,9 +2,9 @@ Welcome to the cubius wiki!
 
 1. [Experiment Script](#experiment-script)
 2. [API](#api)
-  * Unordered sub-list. 
+  * [Experiment Elements](#experiment-elements)
 
-  *[Experiment Elements](#experiment-elements)
+  *
 
 # Experiment Script
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
