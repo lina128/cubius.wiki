@@ -1,6 +1,6 @@
 Welcome to the cubius wiki!
-[Experiment Script](#experiment-script)
-[API](#api)
+1.[Experiment Script](#experiment-script)
+2.[API](#api)
     [Experiment Elements](#experiment-elements)
 
 # Experiment Script
