@@ -12,7 +12,6 @@ Structure is an array of JSON objects that contains experiment elements. The ind
 
 Number. The unique id of an experiment element.
 
-
 **level**
 
 String. The type of an experiment element, can be 'trial', 'block', or 'run'.
@@ -51,7 +50,7 @@ String. A url or base64 encoding of a screenshot of the element.
 
 
 ## fixationDuration
-
+FixationDuration can be a string or a number that specifies the blank duration (in milliseconds) between two trials.
 
 # API
 ## Experiment Elements
