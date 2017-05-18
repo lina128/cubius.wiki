@@ -2,7 +2,7 @@ Welcome to the cubius wiki!
 
 1. First ordered list item
 2. Another item
-⋅⋅* Unordered sub-list. 
+  * Unordered sub-list. 
 
 1. [Experiment Script](#experiment-script)
 
