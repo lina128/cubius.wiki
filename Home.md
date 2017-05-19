@@ -2,9 +2,9 @@ Welcome to the cubius wiki!
 
 1. [Experiment Script](#experiment-script)
 2. [API](#api)
-  * [Experiment Elements](#experiment-elements)
-  * [Modules](#modules)
-  ** [Run](#run)
+  [Experiment Elements](#experiment-elements)
+  [Modules](#modules)
+   [Run](#run)
   * [Effects](#effects)
 
 # Experiment Script
