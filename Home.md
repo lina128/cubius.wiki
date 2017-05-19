@@ -61,7 +61,7 @@ FixationDuration can be a string or a number that specifies the blank duration (
 
 # API
 ## Experiment Elements
-### Trial
+### trial
 Trial is the basic unit in an experiment. The basic information of trials are in `store.structure`. The settings of trials are in `store.entities`.
 
 trial in `structure` is an object with the following attributes:
