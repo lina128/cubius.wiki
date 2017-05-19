@@ -61,7 +61,7 @@ JSON object. A set of settings for the element. Different modules have different
 
 **condition**
 
-JSON object. A set of [conditions](#condition) for the element.
+JSON object. A set of conditions for the element. Each condition has a key of a unique id and a value that is in turn a JSON object with the following keys: `name`, `color`. `name` can be any custom-defined condition name. `color` has to be a valid hex color code.
 
 **screenshot**
 
