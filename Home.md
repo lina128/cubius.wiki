@@ -281,8 +281,13 @@ String. The url of a survey link to load the survey. `reactionTime` and `surveyR
 The result of an experiment is printed in the console of the browser debug window in two formats, Javascript object and CSV. The minimal structure of a result has the following fields for each trial: `id`, `order`, `module`, `screenshot`, `note`, `condition`. A trial may have additional fields depending on the input option and module type.
 
 `id`  The unique identifier of the trial.
+
 `order`  The order that the trial was run in the experiment.
+
 `module` The name of the the module used to create the trial.
+
 `screenshot`  The screenshot of the trial.
+
 `note`  Any personal note of the trial.
+
 `condition`  The conditions of the trial.
