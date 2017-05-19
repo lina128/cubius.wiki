@@ -164,6 +164,36 @@ String or Number. Set the height of the image. If height is not set, the origina
 
 JSON object. Set the animation effect of the image. Can be 'none', 'flicker', 'flip', 'rotate'. See [effect](#effect) for settings. 
 
+### Mot
+`name`  Mot
+
+`type`  MOT
+
+`setting`
+
+**image**
+
+String. The url of the image.
+
+**targetCount**
+
+Number or String. The number of targets to track.
+
+**nonTargetCount**
+
+Number or String. The number of non-targets.
+
+**velocity**
+
+String or Number. The velocity of the objects moving pixels/second.
+
+**interactMode**
+
+String. The interact mode when two objects move close. Can be: collide, pass.
+
+**duration**
+
+String or Number. The duration of the objects moving in milliseconds.
 
 ## Effects
 
