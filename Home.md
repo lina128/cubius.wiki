@@ -7,6 +7,14 @@ Welcome to the cubius wiki!
    2.1 [Modules](#modules)
 
       [Run](#run)
+     
+      [Block](#block)
+
+      [Text](#text)
+
+      [Image](#image)
+
+      [MOT](#mot)
   
    2.2 [Effects](#effects)
 
