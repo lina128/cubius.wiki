@@ -15,8 +15,18 @@ Welcome to the cubius wiki!
       [Image](#image)
 
       [MOT](#mot)
+      
+      [Create New Module](#create-new-module)
   
    2.2 [Effects](#effects)
+
+      [Flicker](#flicker)
+     
+      [Flip](#flip)
+
+      [Rotate](#rotate)
+
+      [Create New Effect](#create-new-effect)
 
    2.3 [Input Options](#input-options)
 
@@ -198,6 +208,13 @@ String. The interact mode when two objects move close. Can be: collide, pass.
 **duration**
 
 String or Number. The duration of the objects moving in milliseconds.
+
+### Create New Module
+Use the modules in the file directory `src/states` as examples. Each module is an extended class of a Phaser state. To learn more about Phaser state, please read the tutorial (http://www.emanueleferonato.com/2014/08/28/phaser-tutorial-understanding-phaser-states/) by Emanuele Feronato, and Phaser's documentation (https://photonstorm.github.io/phaser-ce/). Creating a new module in Cubius is no different than creating a new state in Phaser. But it require a few extra steps (important):
+
+1. At the end of a state, call this.game.waitResponse(). This function will make your module alert to the user input.
+
+2. Add your new state to the index.js file in the directory (`src/state/index.js`), use all capital letter when exporting your state.
 
 ## Effects
 ### Flicker
