@@ -17,6 +17,7 @@ Welcome to the cubius wiki!
       [MOT](#mot)
   
    2.2 [Effects](#effects)
+
    2.3 [Input Options](#input-options)
 
 # Experiment Script
@@ -58,7 +59,7 @@ String. The type of the [module](#modules) used to create the element.
 
 **setting**
 
-JSON object. A set of settings for the element. Different modules have different settings, refer to the corresponding module for settings.
+JSON object. A set of settings for the element. All modules have to have at least one input option specified in their settings. Other than input settings, different modules will have different settings, refer to the [modules](#modules) and [input options](#input-options) for settings.
 
 **condition**
 
@@ -232,6 +233,8 @@ String or Number. The number of times to repeat the rotate animation. Set to -1 
 Boolean. Whether rotate clockwise. Default is true.
 
 ## Input Options
+`inputAutoTimedAdvance` can co-exist with other input options. The other input options are listed below in their priority order. When two input options are present, the higher order one will over-ride the lower order one.
+
 `inputAutoTimedAdvance`
 
 String or Number. The time in milliseconds to display the current trial, after which it will proceed to the next trial.
