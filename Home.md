@@ -20,6 +20,8 @@ Welcome to the cubius wiki!
 
    2.3 [Input Options](#input-options)
 
+3. [Results](#results)
+
 # Experiment Script
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
 
@@ -237,13 +239,15 @@ Boolean. Whether rotate clockwise. Default is true.
 
 `inputAutoTimedAdvance`
 
-String or Number. The time in milliseconds to display the current trial, after which it will proceed to the next trial.
+String or Number. The time in milliseconds to display the current trial, after which it will proceed to the next trial. `reactionTime` will be recorded, it is the same as the time set for this input option.
 
 `inputKeyAdvance`
 
-Array. An array of valid key code, which listens to keydown event on the keyboard and then proceed to the next trial. Key code from a to z is 65 to 90.
+Array. An array of valid key code, which listens to keydown event on the keyboard and then proceed to the next trial. Key code from a to z is 65 to 90. `keyPress` and `reactionTime` will be recorded.
 
 `inputErrorFeedbackKeyAdvance` `inputErrorFeedbackErrorKey` `inputErrorFeedbackMessage` `inputErrorFeedbackAllowCorrection`
+
+`reactionTime` `keyPress` `wrongKeyPress` will be recorded
 
 `inputErrorFeedbackKeyAdvance`
 
@@ -263,12 +267,22 @@ Boolean. Whether allow correction, default is true. If set to false, the trial w
 
 `inputNextButton`
 
-Boolean. Whether display a next button, which by clicking will proceed to the next trial.
+Boolean. Whether display a next button, which by clicking will proceed to the next trial. `reactionTime` will be recorded.
 
 `inputTextResponse`
 
-Boolean. Whether display a text area for free text response and a next button.
+Boolean. Whether display a text area for free text response and a next button. `reactionTime` and `timeResponse` will be recorded.
 
 `inputSurveyResponse`
 
-String. The url of a survey link to load the survey.
+String. The url of a survey link to load the survey. `reactionTime` and `surveyResponse` will be recorded.
+
+# Results
+The result of an experiment is printed in the console of the browser debug window in two formats, Javascript object and CSV. The minimal structure of a result has the following fields for each trial: `id`, `order`, `module`, `screenshot`, `note`, `condition`. A trial may have additional fields depending on the input option and module type.
+
+`id`  The unique identifier of the trial.
+`order`  The order that the trial was run in the experiment.
+`module` The name of the the module used to create the trial.
+`screenshot`  The screenshot of the trial.
+`note`  Any personal note of the trial.
+`condition`  The conditions of the trial.
