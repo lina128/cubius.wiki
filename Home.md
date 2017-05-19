@@ -162,7 +162,7 @@ String or Number. Set the height of the image. If height is not set, the origina
 
 **effect**
 
-JSON object. Set the animation effect of the image. Can be 'none', 'flicker', 'flip', 'rotate'. See [effect](#effect) for settings. 
+JSON object. Set the animation effect of the image. Can be 'none', 'flicker', 'flip', 'rotate'. See [effects](#effects) for settings. 
 
 ### Mot
 `name`  Mot
@@ -196,4 +196,36 @@ String. The interact mode when two objects move close. Can be: collide, pass.
 String or Number. The duration of the objects moving in milliseconds.
 
 ## Effects
+### Flicker
 
+**duration**
+
+String or Number. The duration to flicker once in milliseconds.
+
+**repeat**
+
+String or Number. The number of times to repeat the flicker animation. Set to -1 to repeat forever.
+
+### Flip
+
+**duration**
+
+String or Number. The duration to flip once in milliseconds.
+
+**repeat**
+
+String or Number. The number of times to repeat the flip animation. Set to -1 to repeat forever.
+
+### Rotate
+
+**duration**
+
+String or Number. The duration to rotate 360 degree in milliseconds.
+
+**repeat**
+
+String or Number. The number of times to repeat the rotate animation. Set to -1 to repeat forever.
+
+**clockwise**
+
+Boolean. Whether rotate clockwise. Default is true.
