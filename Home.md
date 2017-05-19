@@ -6,9 +6,9 @@ Welcome to the cubius wiki!
   
    2.1 [Modules](#modules)
 
-   [Run](#run)
+   2.1.1 [Run](#run)
   
-   [Effects](#effects)
+   2.2 [Effects](#effects)
 
 # Experiment Script
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
