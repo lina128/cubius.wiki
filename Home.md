@@ -4,11 +4,11 @@ Welcome to the cubius wiki!
 
 [API](#api)
 
-  [Modules](#modules)
+    [Modules](#modules)
 
-   [Run](#run)
+    [Run](#run)
   
-  [Effects](#effects)
+    [Effects](#effects)
 
 # Experiment Script
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
