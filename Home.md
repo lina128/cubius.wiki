@@ -3,8 +3,7 @@ Welcome to the cubius wiki!
 [Experiment Script](#experiment-script)
 
 [API](#api)
-
-   [Modules](#modules)
+  [Modules](#modules)
 
    [Run](#run)
   
