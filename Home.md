@@ -13,7 +13,7 @@ An experiment has the following keys: [structure](#structure), [entity](#entity)
 You can go to example.json in the repository for example scripts.
 
 ## structure
-Structure is an array of JSON objects that contains experiment elements. The index of the element in the array is its default order in the experiment. The element can be [trial](#trial), [block](#block), or [run](#run). An element has to have the following keys: `id` `level`. Blocks and Runs can also have `children`.
+Structure is an array of JSON objects that contains experiment elements. The index of the element in the array is its default order in the experiment. The element can be trial, block, or run. An element has to have the following keys: `id` `level`. Blocks and Runs can also have `children`.
 
 **id**
 
@@ -60,34 +60,98 @@ String. A url or base64 encoding of a screenshot of the element.
 FixationDuration can be a string or a number that specifies the blank duration (in milliseconds) between two trials.
 
 # API
-## Experiment Elements
-### trial
-Trial is the basic unit in an experiment. The basic information of trials are in `store.structure`. The settings of trials are in `store.entities`.
+## Modules
+### Run
+`name`  Run
 
-trial in `structure` is an object with the following attributes:
+`type`  RUN
 
-Variable | Type | Default | Description
----------| ---- | ------- |-----------
-id | Number | 1 | an increasing unique index that represents the trial.
-level | String | 'trial' |
-screenshot | String | '' | a thumbnail of PNG encoding.
-selected | Boolean | false | whether the trial is currently selected.
+`setting`
 
+**shuffle**
 
-trial in `entities` is a key value pair, key is the trial id, and value is an object with the following attributes:
+Boolean. Whether shuffle the order of the blocks in run. Default is false.
 
-Variable | Type | Description
----------| ---- | -----------
-id | Number | id is an increasing unique index that represents the trial.
-type | String | can be: 'TEXT', 'IMAGE', 'IAT', etc.
-name | String | can be: 'Text', 'Image', 'Implicit Association Test', etc.
-condition | Object | {} | within condition, attribute represents one condition with `name` and `color`.
-trialSetting | Object | within trialSetting, each attribute represents one setting with `name` `type` `value` `options` `display` `hints`
+**abtesting**
+
+Boolean. Whether randomly present one block in run. Default is false.
 
 ### Block
-### Run
 
-## Modules
+**shuffle**
+
+Boolean. Whether shuffle the order of the trials in block. Default is false.
+
+**repeat**
+
+String or Number. Number of times to repeat trials in block. Default is 0, no repeat.
+
+**lockFirst**
+
+Boolean. Whether exclude the first trial in block from shuffling and repeating. Default is false, not excluded.
+
+**lockBottom**
+
+Boolean. Whether exclude the bottom trial in block from shuffling and repeating. Default is false, not excluded.
+
+### Text
+`name`  Text
+
+`type`  TEXT
+
+`setting`
+
+**content**
+
+String. The content of the text trial. Use \n for newline.
+
+**font**
+
+String. Can be Courier, Arial, Times, sans-serif, serif.
+
+**fontSize**
+
+Number or String. The font size of the text.
+
+**fontColor**
+
+String. It has to be a valid hex color code.
+
+**fontWeight**
+
+String. Can be normal, bold.
+
+### Image
+`name`  Image
+
+`type`  IMAGE
+
+`setting`
+
+**image**
+
+String. The url of the image.
+
+**alignH**
+
+String. The alignment of the image horizontally. Can be left, center, right.
+
+**alignV**
+
+String. The alignment of the image vertically. Can be top, middle, bottom.
+
+**width**
+
+String or Number. Set the width of the image. If width is not set, the original width of the image will be used.
+
+**height**
+
+String or Number. Set the height of the image. If height is not set, the original height of the image will be used.
+
+**effect**
+
+JSON object. Set the animation effect of the image. Can be 'none', 'flicker', 'flip', 'rotate'. See [effect](#effect) for settings. 
+
 
 ## Effects
 
