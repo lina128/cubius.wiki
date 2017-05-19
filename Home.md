@@ -6,7 +6,7 @@ Welcome to the cubius wiki!
   
    2.1 [Modules](#modules)
 
-       [Run](#run)
+      [Run](#run)
   
    2.2 [Effects](#effects)
 
