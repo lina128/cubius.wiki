@@ -4,6 +4,7 @@ Welcome to the cubius wiki!
 2. [API](#api)
   * [Experiment Elements](#experiment-elements)
   * [Modules](#modules)
+  ** [Run](#run)
   * [Effects](#effects)
 
 # Experiment Script
