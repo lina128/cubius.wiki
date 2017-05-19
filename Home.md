@@ -214,7 +214,7 @@ Use the modules in the file directory `src/states` as examples. Each module is a
 
 1. At the end of a state, call this.game.waitResponse(). This function will make your module alert to the user input.
 
-2. Add your new state to the index.js file in the directory (`src/state/index.js`), use all capital letter when exporting your state.
+2. Add your new state to the index.js file in the directory (`src/states/index.js`), use all capital letter when exporting your state.
 
 ## Effects
 ### Flicker
@@ -250,6 +250,9 @@ String or Number. The number of times to repeat the rotate animation. Set to -1 
 **clockwise**
 
 Boolean. Whether rotate clockwise. Default is true.
+
+### Create New Effect
+Use the effects in the file directory `src/states/effects` as examples. You can create new effects using Phaser's animation, tween functions, or filters. To learn more, check out Phaser's examples (https://phaser.io/examples). Make sure that you add your new effect to the index.js file in the directory (`src/states/effects/index.js`), use all lowercase letter when exporting your effect.
 
 ## Input Options
 `inputAutoTimedAdvance` can co-exist with other input options. The other input options are listed below in their priority order. When two input options are present, the higher order one will over-ride the lower order one.
