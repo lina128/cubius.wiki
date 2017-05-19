@@ -17,6 +17,7 @@ Welcome to the cubius wiki!
       [MOT](#mot)
   
    2.2 [Effects](#effects)
+   2.3 [Input Options](#input-options)
 
 # Experiment Script
 Experiment scripts need to be valid JSON. You can validate your JSON with any online JSON validator, check out `JSONLint` (https://jsonlint.com/). 
@@ -229,3 +230,42 @@ String or Number. The number of times to repeat the rotate animation. Set to -1 
 **clockwise**
 
 Boolean. Whether rotate clockwise. Default is true.
+
+## Input Options
+`inputAutoTimedAdvance`
+
+String or Number. The time in milliseconds to display the current trial, after which it will proceed to the next trial.
+
+`inputKeyAdvance`
+
+Array. An array of valid key code, which listens to keydown event on the keyboard and then proceed to the next trial. Key code from a to z is 65 to 90.
+
+`inputErrorFeedbackKeyAdvance` `inputErrorFeedbackErrorKey` `inputErrorFeedbackMessage` `inputErrorFeedbackAllowCorrection`
+
+`inputErrorFeedbackKeyAdvance`
+
+Array. An array of valid key code, which listens to keydown event on the keyboard and then proceed to the next trial. Key code from a to z is 65 to 90.
+
+`inputErrorFeedbackErrorKey`
+
+Array. An array of valid key code, which listens to keydown event on the keyboard and then record the error key pressed. Key code from a to z is 65 to 90.
+
+`inputErrorFeedbackMessage`
+
+String. A text message to show after an error key is pressed. Default is an empty string, showing nothing.
+
+`inputErrorFeedbackAllowCorrection`
+
+Boolean. Whether allow correction, default is true. If set to false, the trial will only allow one key press, no matter correct or incorrect, it will proceed to the next trial. 
+
+`inputNextButton`
+
+Boolean. Whether display a next button, which by clicking will proceed to the next trial.
+
+`inputTextResponse`
+
+Boolean. Whether display a text area for free text response and a next button.
+
+`inputSurveyResponse`
+
+String. The url of a survey link to load the survey.
