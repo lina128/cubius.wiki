@@ -1,8 +1,8 @@
 Welcome to the cubius wiki!
 
-[Experiment Script](#experiment-script)
+1.[Experiment Script](#experiment-script)
 
-[API](#api)
+2.[API](#api)
   
   [Modules](#modules)
 
